@@ -10,6 +10,13 @@
 
 
 
+###   source guard   ###
+
+[ -n "${BF__USAGE__LOADED:-}" ] && return 0
+BF__USAGE__LOADED=1
+
+
+
 ###   global variables   ###
 
 declare BF__USAGE__TEXT
@@ -36,7 +43,7 @@ bf__usage_set() {
 
 
 # Get help page text.
-bf__usge_get() {
+bf__usage_get() {
 
     # Print help message.
     # Print an error if BF__USAGE__TEXT is not yet set.

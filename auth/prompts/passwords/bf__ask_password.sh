@@ -13,6 +13,13 @@
 
 
 
+###   source guard   ###
+
+[ -n "${BF__ASK_PASSWORD__LOADED:-}" ] && return 0
+BF__ASK_PASSWORD__LOADED=1
+
+
+
 ###   functions   ###
 
 # Ask for a password.
