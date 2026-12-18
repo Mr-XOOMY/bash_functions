@@ -7,6 +7,9 @@
 # This function is for asking a password.
 # It reads the input safely and checks if the passwords are equal.
 # The password is saved via a name referenced variable.
+# $1 = bf__ask_password__nameref__password: This variables saves the password and gives it back va a namereference.
+# $2 = bf__ask_password__question1: This variable is the first question, defaults to "Password        : ".
+# $3 = bf__ask_password__question2: This variable is the second question, defaults to "Confirm password: ".
 
 
 
